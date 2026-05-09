@@ -18,4 +18,4 @@ Dropout layers (0.5) for regularization.
 Fully connected classifier layers for final 4-class categorization.
  Custom Loss Function
  The project uses a weighted combination loss:
- Loss = (1 - e)\text{CrossEntropy} + e\text{DiceLoss}$$
+ Loss = (1 - e)*(CrossEntropy) + e*(DiceLoss)
